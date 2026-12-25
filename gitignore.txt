@@ -1,0 +1,6 @@
+*.csv
+*.parquet
+duck_tmp/
+kaggle.json
+*.joblib
+.ipynb_checkpoints/
