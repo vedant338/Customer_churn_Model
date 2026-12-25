@@ -38,3 +38,6 @@ Open the notebook in Google Colab and run the cells in order. A Kaggle account m
 - Only two months of data and a 14-day feature window.
 - "Churn" means no purchase in 14 days, not that the customer left for good.
 - The test period includes Black Friday.
+## shap_summary
+<img width="329" height="299" alt="shap_summary" src="https://github.com/user-attachments/assets/ead63082-7b9e-43e7-a9c6-f2fb621cac42" />
+
