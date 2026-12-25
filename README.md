@@ -23,6 +23,14 @@ Predicts which recent buyers will **not buy again in the next 14 days**, using a
 
 Churn rate is 77-79%, so accuracy is not used.
 
+What drives the predictions
+Repeat buying is the strongest signal. Buyers who purchased on more days, or made more purchases, have much lower predicted churn.
+Recent engagement matters. A long gap since the last visit raises risk, while more activity in the last 3 days lowers it.
+Browsing volume isn't loyalty. With the other features taken into account, many views or sessions raise predicted risk. This may reflect browsing without buying, but we haven't tested that.
+Broader shopping lowers risk. Buyers who explored more categories and products were predicted as more likely to return.
+
+SHAP explains how the model behaves. It does not show cause and effect.
+
 ## Run it
 Open the notebook in Google Colab and run the cells in order. A Kaggle account may be needed for the download.
 
